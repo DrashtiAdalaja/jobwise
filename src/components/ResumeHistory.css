@@ -1,0 +1,35 @@
+.resume-history-container {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+}
+
+.resume-list {
+  list-style: none;
+  padding: 0;
+}
+
+.resume-item {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.download-btn, .preview-btn {
+  margin-left: 10px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.download-btn:hover, .preview-btn:hover {
+  background-color: #0056b3;
+}

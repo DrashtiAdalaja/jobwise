@@ -1,0 +1,117 @@
+/* Scoped resume builder styles — won't override your global theme.
+   If you want to sync colors with JobWise, set --jw-accent in your app's :root */
+
+.jw-resume-wizard {
+  --jw-accent: var(--jobwise-accent, #0d6efd); /* override in your main CSS if needed */
+  --jw-card-bg: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 22px;
+  box-sizing: border-box;
+}
+
+.jw-header {
+  text-align: center;
+  padding: 10px 0;
+  margin-bottom: 14px;
+  /* do not force a full-width colored bar — it will inherit your site's background */
+}
+.jw-header-inner h2 { margin: 0; font-size: 20px; color: inherit; }
+
+/* step pills */
+.jw-step-indicator {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.jw-step-pill {
+  padding: 6px 10px;
+  border-radius: 18px;
+  background: #eef5ff;
+  color: #094a9b;
+  font-size: 13px;
+}
+.jw-step-pill.active {
+  background: var(--jw-accent);
+  color: white;
+}
+
+/* main card */
+.jw-main { max-width: 1100px; margin: 0 auto; }
+.jw-card {
+  background: var(--jw-card-bg);
+  border-radius: 8px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(20,20,40,0.04);
+  min-height: 240px;
+}
+
+/* sections */
+.jw-section-title { margin: 0 0 10px 0; color: #333; font-size: 16px; }
+
+/* grid helpers */
+.jw-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.jw-grid-2 input { width: 100%; }
+
+/* multi block */
+.jw-multi { background: #fbfcfe; padding: 12px; border-radius: 8px; border: 1px solid #eef2f7; margin-bottom: 12px; }
+.jw-multi textarea { width: 100%; min-height: 70px; margin-top: 8px; }
+
+/* inputs (scoped) */
+.jw-card input[type="text"],
+.jw-card input[type="email"],
+.jw-card input[type="tel"],
+.jw-card input[type="url"],
+.jw-card textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* small helper row */
+.jw-row { margin-top: 10px; }
+
+/* preview */
+.jw-preview { padding: 8px 4px; }
+.jw-preview-header { margin-bottom: 8px; }
+.jw-preview h2 { margin: 0 0 6px 0; font-size: 20px; }
+.jw-preview-contact { color: #444; font-size: 14px; margin-bottom: 10px; }
+
+.jw-preview h4 { margin: 10px 0 6px 0; color: var(--jw-accent); }
+
+/* preview items */
+.jw-preview-item { margin-bottom: 10px; }
+.jw-preview-item-title { font-weight: 600; }
+.jw-preview-item-meta { color: #666; font-size: 13px; margin-bottom: 6px; }
+
+/* actions and buttons (scoped) */
+.jw-nav, .jw-multi-actions, .jw-preview-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 10px; }
+.jw-multi-actions { justify-content:flex-end; }
+
+.jw-btn {
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 0;
+  font-size: 14px;
+}
+.jw-btn.jw-primary { background: var(--jw-accent); color: white; }
+.jw-btn.jw-ghost { background: transparent; border: 1px solid #ddd; color: #333; }
+.jw-btn.jw-outline { background: transparent; border: 1px dashed #ccc; color: #333; }
+
+.jw-btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+/* responsive */
+@media (max-width: 900px) {
+  .jw-grid-2 { grid-template-columns: 1fr; }
+  .jw-step-indicator { gap: 6px; }
+  .jw-card { padding: 14px; }
+}

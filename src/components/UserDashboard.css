@@ -1,0 +1,27 @@
+.dashboard-container {
+  padding: 40px;
+  background-color: #f0f2f5;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.dashboard-sections {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.dashboard-card {
+  background-color: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+}
